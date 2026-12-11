@@ -1,16 +1,44 @@
-# React + Vite
+# Avaya Raj Poudel – Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio repository!
 
-Currently, two official plugins are available:
+This is my personal portfolio website, developed using React to introduce myself, showcase my frontend development skills, and provide a way for visitors to connect with me.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🌐 **Live Website:** [avayaraj.com.np](https://avayaraj.com.np/)
 
-## React Compiler
+## 📌 About the Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The portfolio represents my journey as a web developer, highlighting my background, technical interests, and passion for creating intuitive and user-friendly web experiences.
 
-## Expanding the ESLint configuration
+It features a clean, modern design with a simple white-and-green color theme.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Website Sections
+
+- **Home:** Personal introduction and developer profile.
+- **About Me:** Background, experience, and development interests.
+- **Contact:** Contact information and a message submission form.
+
+## 🛠️ Technologies Used
+
+- React.js – Frontend development.
+- JavaScript – Website functionality.
+- HTML5 – Page structure.
+- CSS3 – Styling and layouts.
+- Git & GitHub – Version control.
+- Vercel – Deployment and hosting.
+
+## 🎯 Project Purpose
+
+This portfolio was created to establish my online presence, showcase my frontend development experience, and demonstrate my ability to build websites using React and modern web technologies.
+
+## 🌍 Deployment
+
+The website is deployed using Vercel and is accessible through my custom domain:
+
+[https://avayaraj.com.np/](https://avayaraj.com.np/)
+
+---
+
+**Designed and developed by Avaya Raj Poudel.**
+
+Always learning, building, and improving! 🚀
